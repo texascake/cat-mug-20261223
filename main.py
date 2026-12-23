@@ -18,6 +18,9 @@ toppled mug and spill occupy the foreground right as the evidence
 its expression refuses to acknowledge.
 
 Competition gate: single PNG, at most 1 MiB, at most 1024x1024.
+
+Drawing at double size and downscaling at the end keeps the ink
+outlines smooth in the final 1024-pixel image.
 """
 import math
 import os

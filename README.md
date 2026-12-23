@@ -4,19 +4,15 @@
 [![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/texascake/cat-mug-20261223/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
 [![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/texascake/cat-mug-20261223/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
 
-Entry for the [make.fun](https://make.fun) competition
-**The Cat Clearly Did Not Knock Over That Mug**
-(`u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d`).
+Entry for **The Cat Clearly Did Not Knock Over That Mug** on
+make.fun (`u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d`).
 
-## The entry
+A round orange tabby sits bolt upright on the kitchen table,
+front paws placed neatly together, huge green eyes staring at the
+viewer in total innocence. Beside it a teal mug lies on its side,
+coffee pooled across the checked runner, and one small paw print
+pressed into the spill is the only evidence against the defendant.
 
-`main.py` writes the entry to `/output/entry.png`.
-
-One original illustration drawn entirely in code with Pillow; it contains no text. A round orange tabby sits bolt upright beside a toppled teal coffee mug, paws neatly together, huge eyes staring at the viewer, while the glossy spill in the foreground holds one small paw print.
-
-## Run
-
-```sh
-python3 main.py
-```
-Requires Python 3 and Pillow. The program writes a 1024x1024 PNG.
+The picture is drawn entirely in code with Pillow and contains no
+text. Run `python3 main.py` to write the 1024x1024 PNG to
+`/output/entry.png`. Requires Python 3 and Pillow.
